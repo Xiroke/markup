@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="135.46666mm"
+   height="135.46669mm"
+   viewBox="0 0 135.46666 135.46669"
+   version="1.1"
+   id="svg1"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient15">
+      <stop
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="0"
+         id="stop14" />
+      <stop
+         style="stop-color:#ffffff;stop-opacity:0;"
+         offset="1"
+         id="stop15" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient12">
+      <stop
+         style="stop-color:#ffe3e3;stop-opacity:1;"
+         offset="0"
+         id="stop10" />
+      <stop
+         style="stop-color:#ffffff;stop-opacity:0;"
+         offset="1"
+         id="stop11" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient1">
+      <stop
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="0"
+         id="stop1" />
+      <stop
+         style="stop-color:#ffffff;stop-opacity:0;"
+         offset="1"
+         id="stop2" />
+    </linearGradient>
+    <radialGradient
+       xlink:href="#linearGradient1"
+       id="radialGradient6"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1,0,0,1.0414521,0,-2.3657471)"
+       cx="65.938278"
+       cy="57.071831"
+       fx="65.938278"
+       fy="57.071831"
+       r="46.647152" />
+    <radialGradient
+       xlink:href="#linearGradient15"
+       id="radialGradient9"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1,0,0,1.0414521,0,-2.3657471)"
+       cx="65.938278"
+       cy="57.071831"
+       fx="65.938278"
+       fy="57.071831"
+       r="46.647152" />
+    <radialGradient
+       xlink:href="#linearGradient12"
+       id="radialGradient10"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1,0,0,1.0414521,0,-2.3657471)"
+       cx="65.938278"
+       cy="57.071831"
+       fx="65.938278"
+       fy="57.071831"
+       r="46.647152" />
+    <radialGradient
+       xlink:href="#linearGradient1"
+       id="radialGradient2"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1,0,0,1.0414521,0,-2.3657471)"
+       cx="65.938278"
+       cy="57.071831"
+       fx="65.938278"
+       fy="57.071831"
+       r="46.647152" />
+  </defs>
+  <g
+     id="layer1"
+     style="fill:url(#radialGradient6)"
+     transform="translate(10.408005,-0.65050031)">
+    <path
+       style="fill:url(#radialGradient2);stroke-width:9.53066"
+       d="m 59.568666,14.754885 c 0,0 3.882697,22.730622 34.030711,33.521927 C 123.7474,59.068119 112.0993,75.59948 98.852437,85.472379 85.605586,95.345276 77.84019,114.63187 66.420487,100.85573 55.000785,87.079594 63.222969,59.527324 47.235386,55.394483 31.247802,51.261642 12.291095,50.113632 21.883646,31.056646 31.476196,11.999657 62.537787,0.7491474 59.568666,14.754885 Z"
+       id="path1" />
+  </g>
+  <g
+     id="g9"
+     style="fill:url(#radialGradient10)"
+     transform="translate(-9.9201294,18.539259)">
+    <path
+       style="fill:url(#radialGradient9);stroke-width:9.53066"
+       d="m 59.568666,14.754885 c 0,0 3.882697,22.730622 34.030711,33.521927 C 123.7474,59.068119 112.0993,75.59948 98.852437,85.472379 85.605586,95.345276 77.84019,114.63187 66.420487,100.85573 55.000785,87.079594 63.222969,59.527324 47.235386,55.394483 31.247802,51.261642 12.291095,50.113632 21.883646,31.056646 31.476196,11.999657 62.537787,0.7491474 59.568666,14.754885 Z"
+       id="path9" />
+  </g>
+</svg>
