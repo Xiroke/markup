@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="css/font.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/index_dark.css">
+    <title>Открой Оренбуржье</title>
+</head>
+<body>
+<header>
+    <div id="logo">
+        Открой оренбурьже
+    </div>
+    <nav id="main-nav">
+        <a href="index.html#search-section">Поиск достопримечательностей</a>
+        <a href="login.html">Войти</a>
+        <a href="register.html">Регистрация</a>
+        <a href="profile.html">Личный кабинет</a>
+
+        <div class="menu">
+            <img src="images/icons/menu.svg" alt="иконка меню" width="44" height="44">
+        </div>
+    </nav>
+</header>
+
+<div class="hero container">
+    <h1>Открой оренбуржье</h1>
+    <div class="h1-subtitle">
+        Платформа для туристов и местных жителей. Делитесь находками и открывайте новые места
+    </div>
+
+    <div class="slider-container">
+        <div class="dots">
+            <input class="dot" type="radio" name="slider" checked>
+            <input class="dot" type="radio" name="slider">
+            <input class="dot" type="radio" name="slider">
+            <input class="dot" type="radio" name="slider">
+        </div>
+        <div class="slider">
+            <div class="slide">
+                <img class="slide__image" src="images/Europa_Asia.jpg" alt="мост Европа Азия">
+                <div class="slide__content">
+                    <div class="slide__title">
+                        Мост «Европа - Азия»
+                    </div>
+                    <div class="slide__description">
+                        Белоснежный мост проходящий на рекой Урал
+                    </div>
+                </div>
+                <div class="slide__gradient"></div>
+            </div>
+            <div class="slide">
+                <img class="slide__image" src="images/Europa_Asia.jpg" alt="мост Европа Азия">
+                <div class="slide__content">
+                    <div class="slide__title">
+                        Мост 2 «Европа - Азия»
+                    </div>
+                    <div class="slide__description">
+                        Белоснежный мост проходящий на рекой Урал
+                    </div>
+                </div>
+                <div class="slide__gradient"></div>
+            </div>
+            <div class="slide">
+                <img class="slide__image" src="images/Europa_Asia.jpg" alt="мост Европа Азия">
+                <div class="slide__content">
+                    <div class="slide__title">
+                        Мост 3 «Европа - Азия»
+                    </div>
+                    <div class="slide__description">
+                        Белоснежный мост проходящий на рекой Урал
+                    </div>
+                </div>
+                <div class="slide__gradient"></div>
+            </div>
+            <div class="slide">
+                <img class="slide__image" src="images/Europa_Asia.jpg" alt="мост Европа Азия">
+                <div class="slide__content">
+                    <div class="slide__title">
+                        Мост 4 «Европа - Азия»
+                    </div>
+                    <div class="slide__description">
+                        Белоснежный мост проходящий на рекой Урал
+                    </div>
+                </div>
+                <div class="slide__gradient"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section id="search-section">
+    <div class="search container">
+        <h2>Поиск</h2>
+        <div class="h2__subtitle">
+            Быстрый доступ к вашим интересам
+        </div>
+        <div class="input-group">
+            <input id="search-input" type="search" class="input input--light" placeholder="Поиск" list="search__list">
+            <datalist id="search__list">
+                <option>Памятники архитектуры</option>
+                <option>Природные объекты</option>
+                <option>Музеи</option>
+            </datalist>
+            <button id="search-button" class="btn btn--white btn--big">
+                Найти
+            </button>
+        </div>
+    </div>
+</section>
+
+<section id="advantages-section" class="container">
+    <h2>Наши преймущества</h2>
+    <div class="advantages__list">
+        <div class="advantage">
+            <img class="advantage__image" src="images/icons/image.svg" alt="иконка преймущества">
+            <div>Удобная загрузка фотографий</div>
+        </div>
+        <div class="advantage">
+            <img class="advantage__image" src="images/icons/map-pin.svg" alt="иконка преймущества">
+            <div>Точные координаты на карте</div>
+        </div>
+        <div class="advantage">
+            <img class="advantage__image" src="images/icons/description.svg" alt="иконка преймущества">
+            <div>Подробные описания от местных жителей</div>
+        </div>
+        <div class="advantage">
+            <img class="advantage__image" src="images/icons/message.svg" alt="иконка преймущества">
+            <div>Актуальная информация и отзывы путешественников</div>
+        </div>
+    </div>
+</section>
+
+<section id="popular-section" class="container">
+    <h2>Популярные достопримечательности</h2>
+    <div class="landmarks">
+        <div class="landmark-card">
+            <div class="landmark__image-wrapper">
+                <img class="landmark__image" src="images/Europa_Asia.jpg" alt="фото достопримечательности">
+                <div class="landmark__district">
+                    Ленинский район
+                </div>
+                <div class="landmark__amount-image">
+                    <img src="images/icons/image.svg" alt="иконка фото"> 12
+                </div>
+            </div>
+            <div class="landmark__content">
+                <div class="landmark__category">
+                    Памятник архитектуры
+                </div>
+                <div class="landmark__title">
+                    Мост «Европа - Азия»
+                </div>
+                <div class="landmark__raiting">
+                    <img src="images/icons/golden-star.svg" alt="золотая звезда">
+                    <img src="images/icons/golden-star.svg" alt="золотая звезда">
+                    <img src="images/icons/golden-star.svg" alt="золотая звезда">
+                    <img src="images/icons/golden-star.svg" alt="золотая звезда">
+                    <img src="images/icons/star.svg" alt="звезда">
+                    <span>4.9</span>
+                </div>
+                <div class="landmark__coords">24.2412, 43.5254</div>
+                <div class="landmark__separator"></div>
+                <div class="landmark__bottom">
+                    <div class="landmark__author">
+                        Автор: <span>Светлана</span>
+                    </div>
+                    <a href="landmark.html" class="btn btn--primary btn--small">Подробнее</a>
+                </div>
+            </div>
+        </div>
+        <div class="landmark-card">
+            <div class="landmark__image-wrapper">
+                <img class="landmark__image" src="images/Europa_Asia.jpg" alt="фото достопримечательности">
+                <div class="landmark__district">
+                    Ленинский район
+                </div>
+                <div class="landmark__amount-image">
+                    <img src="images/icons/image.svg" alt="иконка фото"> 12
+                </div>
+            </div>
+            <div class="landmark__content">
+                <div class="landmark__category">
+                    Памятник архитектуры
+                </div>
+                <div class="landmark__title">
+                    Мост «Европа - Азия»
+                </div>
+                <div class="landmark__raiting">
+                    <img src="images/icons/golden-star.svg" alt="золотая звезда">
+                    <img src="images/icons/golden-star.svg" alt="золотая звезда">
+                    <img src="images/icons/golden-star.svg" alt="золотая звезда">
+                    <img src="images/icons/golden-star.svg" alt="золотая звезда">
+                    <img src="images/icons/star.svg" alt="звезда">
+                    <span>4.9</span>
+                </div>
+                <div class="landmark__coords">24.2412, 43.5254</div>
+                <div class="landmark__separator"></div>
+                <div class="landmark__bottom">
+                    <div class="landmark__author">
+                        Автор: <span>Светлана</span>
+                    </div>
+                    <a href="landmark.html" class="btn btn--primary btn--small">Подробнее</a>
+                </div>
+            </div>
+        </div>
+        <div class="landmark-card">
+            <div class="landmark__image-wrapper">
+                <img class="landmark__image" src="images/Europa_Asia.jpg" alt="фото достопримечательности">
+                <div class="landmark__district">
+                    Ленинский район
+                </div>
+                <div class="landmark__amount-image">
+                    <img src="images/icons/image.svg" alt="иконка фото"> 12
+                </div>
+            </div>
+            <div class="landmark__content">
+                <div class="landmark__category">
+                    Памятник архитектуры
+                </div>
+                <div class="landmark__title">
+                    Мост «Европа - Азия»
+                </div>
+                <div class="landmark__raiting">
+                    <img src="images/icons/golden-star.svg" alt="золотая звезда">
+                    <img src="images/icons/golden-star.svg" alt="золотая звезда">
+                    <img src="images/icons/golden-star.svg" alt="золотая звезда">
+                    <img src="images/icons/golden-star.svg" alt="золотая звезда">
+                    <img src="images/icons/star.svg" alt="звезда">
+                    <span>4.9</span>
+                </div>
+                <div class="landmark__coords">24.2412, 43.5254</div>
+                <div class="landmark__separator"></div>
+                <div class="landmark__bottom">
+                    <div class="landmark__author">
+                        Автор: <span>Светлана</span>
+                    </div>
+                    <a href="landmark.html" class="btn btn--primary btn--small">Подробнее</a>
+                </div>
+            </div>
+        </div>
+        <div class="landmark-card">
+            <div class="landmark__image-wrapper">
+                <img class="landmark__image" src="images/Europa_Asia.jpg" alt="фото достопримечательности">
+                <div class="landmark__district">
+                    Ленинский район
+                </div>
+                <div class="landmark__amount-image">
+                    <img src="images/icons/image.svg" alt="иконка фото"> 12
+                </div>
+            </div>
+            <div class="landmark__content">
+                <div class="landmark__category">
+                    Памятник архитектуры
+                </div>
+                <div class="landmark__title">
+                    Мост «Европа - Азия»
+                </div>
+                <div class="landmark__raiting">
+                    <img src="images/icons/golden-star.svg" alt="золотая звезда">
+                    <img src="images/icons/golden-star.svg" alt="золотая звезда">
+                    <img src="images/icons/golden-star.svg" alt="золотая звезда">
+                    <img src="images/icons/golden-star.svg" alt="золотая звезда">
+                    <img src="images/icons/star.svg" alt="звезда">
+                    <span>4.9</span>
+                </div>
+                <div class="landmark__coords">24.2412, 43.5254</div>
+                <div class="landmark__separator"></div>
+                <div class="landmark__bottom">
+                    <div class="landmark__author">
+                        Автор: <span>Светлана</span>
+                    </div>
+                    <a href="landmark.html" class="btn btn--primary btn--small">Подробнее</a>
+                </div>
+            </div>
+        </div>
+        <div class="landmark-card">
+            <div class="landmark__image-wrapper">
+                <img class="landmark__image" src="images/Europa_Asia.jpg" alt="фото достопримечательности">
+                <div class="landmark__district">
+                    Ленинский район
+                </div>
+                <div class="landmark__amount-image">
+                    <img src="images/icons/image.svg" alt="иконка фото"> 12
+                </div>
+            </div>
+            <div class="landmark__content">
+                <div class="landmark__category">
+                    Памятник архитектуры
+                </div>
+                <div class="landmark__title">
+                    Мост «Европа - Азия»
+                </div>
+                <div class="landmark__raiting">
+                    <img src="images/icons/golden-star.svg" alt="золотая звезда">
+                    <img src="images/icons/golden-star.svg" alt="золотая звезда">
+                    <img src="images/icons/golden-star.svg" alt="золотая звезда">
+                    <img src="images/icons/golden-star.svg" alt="золотая звезда">
+                    <img src="images/icons/star.svg" alt="звезда">
+                    <span>4.9</span>
+                </div>
+                <div class="landmark__coords">24.2412, 43.5254</div>
+                <div class="landmark__separator"></div>
+                <div class="landmark__bottom">
+                    <div class="landmark__author">
+                        Автор: <span>Светлана</span>
+                    </div>
+                    <a href="landmark.html" class="btn btn--primary btn--small">Подробнее</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="partners-section" class="container">
+    <h2>Наши партнёры</h2>
+    <div class="partners">
+        <div class="partner">
+            <img src="images/icons/partner1.svg" alt="фото партнера">
+        </div>
+        <div class="partner">
+            <img src="images/icons/partner2.svg" alt="фото партнера">
+        </div>
+        <div class="partner">
+            <img src="images/icons/partner3.svg" alt="фото партнера">
+        </div>
+    </div>
+</section>
+
+<footer id="footer">
+    <div class="container footer">
+        <div class="footer-item">
+            <div class="footer-title">
+                Навигация
+            </div>
+            <div class="footer__urls">
+                <div class="footer__col">
+                    <a href="index.html">Главная</a>
+                    <a href="login.html">Вход</a>
+                </div>
+                <div class="footer__col">
+                    <a href="register.html">Регистрация</a>
+                    <a href="profile.html">Личный кабинет</a>
+                </div>
+                <div class="footer__col">
+                    <a href="landmark.html">Cтраница достопримечательности</a>
+                    <a href="admin.html">Административная панель</a>
+                </div>
+                <div class="footer__col">
+                    <a href="index_dark.html">Главная - тёмная тема </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-item">
+            <div class="footer-title">
+                Контакты
+            </div>
+            <div class="footer__col">
+                <a href="tel:88007654321">8-800-765-43-21</a>
+                <a href="mailto:info@orenlandmarks.ru">info@orenlandmarks.ru</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
