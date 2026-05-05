@@ -1,0 +1,57 @@
+body {
+    overflow: hidden;
+}
+
+.auth {
+    display: flex;
+    height: calc(100vh - 80px);
+    width: 100vw;
+    align-items: stretch;
+}
+
+.auth__image-wrapper {
+    position: relative;
+    background-color: var(--foreground);
+    flex: 1;
+}
+
+.auth__form {
+    width: 500px;
+    padding: 24px;
+    flex-shrink: 1;
+    overflow-y: auto;
+}
+
+.auth__form form {
+    width: 100%;
+}
+
+.auth__image {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.auth__quote {
+    position: absolute;
+    left: 32px;
+    bottom: 52px;
+    color: var(--background);
+    font-size: 1.5rem;
+}
+
+.auth__bottom {
+    display: flex;
+    gap: 8px;
+}
+
+@media (max-width: 1024px) {
+    .auth__image-wrapper {
+        display: none;
+    }
+
+    .auth__form {
+        margin: 0 auto;
+    }
+}

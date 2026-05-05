@@ -1,0 +1,31 @@
+html {
+    --background: #1d221d;
+    --foreground: #73b54c;
+    --accent: #FEEA00;
+    --secondary: #F3B391;
+    --layout: #F6D4BA;
+}
+
+.landmark-card {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    box-shadow: 0 0 12px 3px rgba(255,255,255,0.06);
+    border-radius: 8px;
+}
+
+img[src="images/icons/star.svg"] {
+    filter: invert(1);
+}
+
+.partner {
+    background-color: var(--foreground);
+}
+
+.input:focus {
+    border-color: white;
+}
+
+.slide__content {
+    color: white;
+}
